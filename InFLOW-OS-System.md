@@ -4,7 +4,7 @@
 
 InFLOW OS™ is a **recursive, identity-led operating system** designed to support leaders whose identity evolves faster than traditional business infrastructure can sustain.
 
-It operates within the category of **Recursive Identity Architecture™** — systems designed to evolve *with* the leader instead of constraining them.
+It operates within the category of **Recursive Identity Architecture™**, systems designed to evolve *with* the leader instead of constraining them.
 
 InFLOWential® is the identity.  
 InFLOW OS™ is the architecture that supports it.
