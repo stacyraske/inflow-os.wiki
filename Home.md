@@ -1,7 +1,7 @@
 # InFLOW OS™ Wiki
 Canonical Knowledge Base for InFLOWential® Leadership
 
-Welcome to the official knowledge repository for InFLOW OS™ —  
+Welcome to the official knowledge repository for InFLOW OS™:
 the operating system designed to support the **evolving capacity** of multi-passionate, polymath leaders whose identity has outgrown their infrastructure.
 
 This Wiki serves as the canonical reference for the concepts, frameworks, language, and architectural principles that govern the InFLOWential® ecosystem.
@@ -14,7 +14,7 @@ This is identity infrastructure.
 
 ## What Is InFLOW OS™
 
-InFLOW OS™ is a recursive, identity-led operating system that **translates polymathic genius into scalable, multi-profit ecosystems** — without burnout, fragmentation, or self-betrayal.
+InFLOW OS™ is a recursive, identity-led operating system that **translates polymathic genius into scalable, multi-profit ecosystems** without burnout, fragmentation, or self-betrayal.
 
 It exists to solve a single, systemic problem:
 
