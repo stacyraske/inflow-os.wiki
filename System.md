@@ -22,26 +22,6 @@ Rather than optimizing effort, InFLOW OS replaces **willpower with architecture*
 
 ---
 
-## The 9-Chamber System
-
-The InFLOW OS™ framework operates through **nine interdependent chambers**, each addressing a specific breakdown point in identity-led scale.
-
-The chambers are grouped into three harmonic phases:
-
-### Chambers 1–3: Foundation (Harmonics)  
-Identity stabilization, signal clarity, and authority architecture.
-
-### Chambers 4–6: Expression (Resonance)  
-Message coherence, offer recursion, and relational continuity.
-
-### Chambers 7–9: Scale (Amplification)  
-Systems leverage, authority expansion, and sovereign legacy.
-
-The chambers are **non-linear**.  
-Leaders enter where pressure or misalignment is highest.
-
----
-
 ## System Design Principles
 
 InFLOW OS™ is built on five governing principles:
