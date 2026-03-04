@@ -1,4 +1,4 @@
-# InFLOW OS™ — System Architecture
+# InFLOW OS™ — Authority Architecture
 
 ## Framework Overview
 
